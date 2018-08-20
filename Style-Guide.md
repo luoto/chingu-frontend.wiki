@@ -1,1 +1,1 @@
-Welcome to the chingu-frontend wiki!
+![style guide](https://i.imgur.com/GynMT47.png)
